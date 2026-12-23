@@ -4,7 +4,7 @@
 Este repositório documenta um **segundo cérebro** criado no NotebookLM (Gemini Notebook) para guiar quem já conhece lógica de programação a aprender **Godot 4.x com GDScript** do zero até conseguir desenvolver um jogo completo em 2D por conta própria.
 
 ## Link do Notebook Compartilhado
-- **Acesse o caderno no NotebookLM:** [COLE_AQUI_O_LINK_COMPARTILHADO_DO_NOTEBOOK]
+- **Acesse o caderno no NotebookLM:** https://notebook.google.com/notebook/0095b0b5-6264-4f08-b57a-1baff7a211c8
 
 ## Fontes Utilizadas
 Todas as fontes foram extraídas diretamente do repositório oficial da documentação da Godot (`godot-docs`, arquivos `.rst`), consolidadas em Markdown e **limpas de blocos/referências a C#/.NET** para manter o foco exclusivo em GDScript e preservar o limite de fontes do caderno.
